@@ -1,0 +1,10 @@
+{
+  "name": "Just-OS",
+  "shortName": "J-OS",
+  "version": "2.4",
+  "patch": "January 2027",
+  "releaseDate": "2027-01-01",
+  "channel": "stable",
+  "studio": "MoonLight Studios",
+  "repo": "https://github.com/Moonlight-Studios-Dev5/J-OS-Desktop"
+}
