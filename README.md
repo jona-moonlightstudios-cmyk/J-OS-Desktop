@@ -34,4 +34,5 @@
 ## 📄 Repository
 
 * **Project:** `J-OS-Desktop`
-* **Developer:** Jona (MoonLight Studios)
+* **Developer:** MoonLight Studios
+* **Contact:** moonlightstudios.dev5@gmail.com
