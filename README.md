@@ -5,6 +5,7 @@
 ![Built With](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20Vanilla%20JS-informational)
 
 **J-OS** is a custom, lightweight desktop operating system shell built with pure HTML, CSS, and vanilla JavaScript—designed to run smoothly both in modern browsers and inside **QEMU** via `systemBridge.js`.
+**J-OS** Stands for **Just-OS**
 
 > **🚧 Development Status:** J-OS is actively under development.
 > **📅 Expected Release:** **January 2027**
@@ -55,6 +56,8 @@
 1. A **camera and microphone** are recommended for certain apps (such as **Camera** and **Voice Recorder**), along with any optional hardware.
 2. You can install **J-OS (Just-OS)** on PCs below these specifications, though performance will likely be laggy and non-responsive.
 3. On older or low-end PCs, enable **`.perf-mode`** in Settings for lighter visuals and smoother responsiveness.
+4. Using **J-OS (Just-OS)** in a web browser is for **testing purposes only**, as browsers do not provide a system bridge for real hardware, file system, or power controls.
+
 
 ---
 
