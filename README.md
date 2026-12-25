@@ -31,6 +31,33 @@
 
 ---
 
+## System Requirements
+
+| Component | Minimum | Recommended |
+| :--- | :--- | :--- |
+| **Platform** | Any Modern Browser | QEMU (Desktop Build) |
+| **OS (Host)** | Windows 10, Linux, macOS, or Android | Windows 10/11 (64-bit) or Linux |
+| **CPU** | Dual-Core 2.0 GHz+ | Quad-Core 2.0 GHz+ (Virtualization / VT-x / AMD-V enabled for QEMU) |
+| **RAM** | 2–3 GB | 4–6 GB+ |
+| **Storage** | 5 GB free | 10 GB free (SSD recommended for faster boot & shutdown) |
+| **Display** | 480p | 720p or higher |
+| **Graphics (GPU)** | Integrated graphics with basic 2D/CSS support | Hardware-accelerated GPU (for smooth blur & animations) |
+| **Audio** | Not required | Working speakers / headphones (for Media Player & Focus Timer) |
+| **Input** | Mouse / Touch or Keyboard | Keyboard + Mouse (or Touchscreen) |
+| **Internet** | Not required after installing | Required for daily use (updates, web browsing) |
+
+### Supported Browsers (Web Mode)
+* **Chrome / Edge / Brave** (latest versions)
+* **Firefox / Safari** (latest versions)
+* *JavaScript and `localStorage` must be enabled for saving apps, settings, and files.*
+
+### Notes
+1. A **camera and microphone** are recommended for certain apps (such as **Camera** and **Voice Recorder**), along with any optional hardware.
+2. You can install **J-OS (Just-OS)** on PCs below these specifications, though performance will likely be laggy and non-responsive.
+3. On older or low-end PCs, enable **`.perf-mode`** in Settings for lighter visuals and smoother responsiveness.
+
+---
+
 ## 📄 Repository
 
 * **Project:** `J-OS-Desktop`
